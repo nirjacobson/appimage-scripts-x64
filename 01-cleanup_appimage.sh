@@ -2,7 +2,7 @@
 
 PROJECT=$1
 
-cd "~/GitHub/$PROJECT/AppImage_x64"
+cd ~/GitHub/"$PROJECT"/AppImage_x64
 rm -rf lib etc
 mkdir lib
 cd usr

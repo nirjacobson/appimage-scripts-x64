@@ -2,7 +2,7 @@
 
 PROJECT=$1
 
-cd "~/GitHub/$PROJECT/AppImage_x64/usr/lib64"
+cd ~/GitHub/"$PROJECT"/AppImage_x64/usr/lib64
 mkdir -p qt6/plugins
 mkdir tmp
 cp qt6/plugins/platforms/{libqxcb*,libqwayland*} tmp/

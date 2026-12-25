@@ -2,7 +2,7 @@
 
 PROJECT=$1
 
-cd "~/GitHub/$PROJECT"
+cd ~/GitHub/"$PROJECT"
 cp "build_x64/$PROJECT" "AppImage_x64/usr/bin/"
 
 cd "AppImage_x64/usr"
