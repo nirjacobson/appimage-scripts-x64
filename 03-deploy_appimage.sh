@@ -9,7 +9,7 @@ if [[ -z $PROJECT ]]; then
 fi
 
 if [[ -n $SYSTEM ]]; then
-	./appimagetool-951-x86_64.AppImage -s deploy "~/GitHub/$PROJECT"/AppImage_x64/usr/share/applications/*.desktop
+	./appimagetool-x86_64.AppImage -s deploy "~/GitHub/$PROJECT"/AppImage_x64/usr/share/applications/*.desktop
 else
-	./appimagetool-951-x86_64.AppImage deploy "~/GitHub/$PROJECT"/AppImage_x64/usr/share/applications/*.desktop
+	./appimagetool-x86_64.AppImage deploy "~/GitHub/$PROJECT"/AppImage_x64/usr/share/applications/*.desktop
 fi
