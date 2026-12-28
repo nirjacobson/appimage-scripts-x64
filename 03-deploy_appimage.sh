@@ -8,7 +8,7 @@ if [[ -z $PROJECT ]]; then
 	SYSTEM=
 fi
 
-rm ~/GitHub/"$PROJECT"/AppImage_arm64/*.desktop
+rm ~/GitHub/"$PROJECT"/AppImage_x64/*.desktop
 
 if [[ -n $SYSTEM ]]; then
 	./appimagetool-955-x86_64.AppImage -s deploy ~/GitHub/"$PROJECT"/AppImage_x64/usr/share/applications/*.desktop
@@ -16,4 +16,4 @@ else
 	./appimagetool-955-x86_64.AppImage deploy ~/GitHub/"$PROJECT"/AppImage_x64/usr/share/applications/*.desktop
 fi
 
-ln -s ~/GitHub/"$PROJECT"/AppImage_arm64/usr/share/applications/*.desktop ~/GitHub/"$PROJECT"/AppImage_arm64/
+ln -s ~/GitHub/"$PROJECT"/AppImage_x64/usr/share/applications/*.desktop ~/GitHub/"$PROJECT"/AppImage_arm64/
